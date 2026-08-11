@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44" role="img" aria-labelledby="title">
+  <title id="title">Símbolo do Portfólio</title>
+  <path fill="#3066f6" d="M20 0 38 10v24L20 44 2 34V10L20 0Z"/>
+  <path fill="#07090f" d="M20 6.5 32.5 13v17.6L20 37.5 7.5 30.6V13L20 6.5Z"/>
+  <path fill="#d6a956" d="m20 10 3.2 8.2L32 22l-8.8 3.8L20 34l-3.2-8.2L8 22l8.8-3.8L20 10Z"/>
+  <circle cx="20" cy="22" r="4.3" fill="#f4f6fb"/>
+</svg>

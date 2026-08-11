@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto Star Wars RPG: ficha web com painel de sessão, rolagens 1d100, perícias, habilidades e inventário.">
+    <meta name="theme-color" content="#07090f">
+    <title>Star Wars RPG - Ficha de Personagem | Portfólio</title>
+    <link rel="icon" href="../assets/brand-mark.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/global.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <link rel="stylesheet" href="../styles/project.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="project-page">
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <site-header data-root=".."></site-header>
+
+    <main id="conteudo">
+        <article>
+            <header class="project-hero">
+                <div class="project-hero__grid" aria-hidden="true"></div>
+                <div class="shell">
+                    <nav class="breadcrumb" aria-label="Navegação estrutural" data-reveal>
+                        <a href="../index.html">Portfólio</a>
+                        <i data-lucide="chevron-right" aria-hidden="true"></i>
+                        <a href="../index.html#projetos">Projetos</a>
+                        <i data-lucide="chevron-right" aria-hidden="true"></i>
+                        <span aria-current="page">Star Wars RPG</span>
+                    </nav>
+
+                    <div class="project-hero__intro">
+                        <div class="project-hero__copy" data-reveal>
+                            <div class="project-kicker">
+                                <span class="status-dot"></span>
+                                Estudo de caso / Projeto 02
+                            </div>
+                            <h1>Star Wars RPG <span>- Ficha de Personagem</span></h1>
+                            <p>Aplicação web que integra o gerenciamento do personagem e os recursos da sessão, incluindo rolagens, perícias, habilidades e inventário.</p>
+                            <div class="project-hero__actions">
+                                <a class="button button--primary" href="https://ficha-rpg-stars-wars.vercel.app/" target="_blank" rel="noreferrer">
+                                    Abrir a ficha
+                                    <i data-lucide="external-link" aria-hidden="true"></i>
+                                </a>
+                                <a class="button button--ghost" href="#funcionalidades">
+                                    Conhecer funcionalidades
+                                    <i data-lucide="arrow-down" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <dl class="project-facts" data-reveal data-delay="100">
+                            <div><dt>Tipo</dt><dd>Aplicação web</dd></div>
+                            <div><dt>Escopo</dt><dd>UX · UI · Front-end</dd></div>
+                            <div><dt>Sistema</dt><dd>Rolagens 1d100</dd></div>
+                            <div><dt>Status</dt><dd><span>Publicado</span></dd></div>
+                        </dl>
+                    </div>
+
+                    <div class="project-hero__preview" data-reveal data-delay="160">
+                        <div class="preview-caption" aria-hidden="true">
+                            <span>STAR WARS RPG / FICHA WEB</span>
+                            <span>PROJETO REAL</span>
+                        </div>
+                        <img src="../assets/star-wars-rpg-interface.jpg" alt="Tela inicial da ficha Star Wars RPG" width="786" height="491">
+                    </div>
+                </div>
+            </header>
+
+            <section class="case-overview case-section" id="visao-geral" aria-labelledby="overview-title">
+                <div class="shell">
+                    <header class="case-heading" data-reveal>
+                        <p class="eyebrow"><span>01</span> Visão geral</p>
+                        <h2 id="overview-title">Gestão do personagem e da sessão em uma única aplicação.</h2>
+                        <p>A ficha reúne dados de identidade, regras, recursos e controles de jogo para reduzir a dependência de ferramentas externas.</p>
+                    </header>
+
+                    <div class="overview-columns">
+                        <section data-reveal>
+                            <span class="overview-columns__index">A / PROBLEMA</span>
+                            <i data-lucide="panels-top-left" aria-hidden="true"></i>
+                            <h3>Dados distribuídos dificultam a consulta</h3>
+                            <p>Vida, esforço, conexão, perícias, equipamentos e anotações precisam ser atualizados e consultados ao longo da sessão.</p>
+                        </section>
+                        <section data-reveal data-delay="80">
+                            <span class="overview-columns__index">B / PROPOSTA</span>
+                            <i data-lucide="gauge" aria-hidden="true"></i>
+                            <h3>Painel centralizado e navegação modular</h3>
+                            <p>Os recursos de uso frequente permanecem próximos às rolagens, enquanto conteúdos extensos são organizados em abas específicas.</p>
+                        </section>
+                        <section data-reveal data-delay="160">
+                            <span class="overview-columns__index">C / RESULTADO</span>
+                            <i data-lucide="save" aria-hidden="true"></i>
+                            <h3>Continuidade entre diferentes sessões</h3>
+                            <p>Os personagens podem ser salvos, carregados e exportados em JSON, preservando os dados e facilitando sua reutilização.</p>
+                        </section>
+                    </div>
+
+                    <div class="system-flow" data-reveal aria-label="Fluxo de funcionamento da ficha Star Wars RPG">
+                        <div class="system-flow__label">
+                            <span>FLUXO DA FICHA</span>
+                            <small>Da criação até a sessão</small>
+                        </div>
+                        <div class="system-flow__step">
+                            <i data-lucide="user-round" aria-hidden="true"></i>
+                            <span><small>01 / ENTRADA</small><strong>Identidade e conceito</strong></span>
+                        </div>
+                        <i class="system-flow__arrow" data-lucide="arrow-right" aria-hidden="true"></i>
+                        <div class="system-flow__step system-flow__step--active">
+                            <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+                            <span><small>02 / CONFIGURAÇÃO</small><strong>Atributos e perícias</strong></span>
+                        </div>
+                        <i class="system-flow__arrow" data-lucide="arrow-right" aria-hidden="true"></i>
+                        <div class="system-flow__step">
+                            <i data-lucide="dices" aria-hidden="true"></i>
+                            <span><small>03 / UTILIZAÇÃO</small><strong>Sessão e rolagens</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features case-section" id="funcionalidades" aria-labelledby="features-title">
+                <div class="shell">
+                    <header class="case-heading case-heading--split" data-reveal>
+                        <div>
+                            <p class="eyebrow"><span>02</span> Funcionalidades</p>
+                            <h2 id="features-title">Ferramentas para criação, gerenciamento e progressão.</h2>
+                        </div>
+                        <p>A interface agrupa os recursos essenciais e separa cada etapa em módulos, preservando a clareza mesmo com grande volume de informações.</p>
+                    </header>
+
+                    <div class="feature-grid">
+                        <article class="feature-block" data-reveal>
+                            <div class="feature-block__top">
+                                <span>01</span>
+                                <i data-lucide="gauge" aria-hidden="true"></i>
+                            </div>
+                            <h3>Painel de sessão</h3>
+                            <p>Movimento, última rolagem, arma rápida, PV, esforço, conexão, créditos e condições são reunidos em uma área de consulta rápida.</p>
+                            <div class="formula-visual" aria-hidden="true">
+                                <span>PV <b>ATUAL</b></span>
+                                <i>·</i>
+                                <span>ESFORÇO <b>0 / 3</b></span>
+                                <i>·</i>
+                                <strong>1D100</strong>
+                            </div>
+                        </article>
+
+                        <article class="feature-block feature-block--violet" data-reveal data-delay="80">
+                            <div class="feature-block__top">
+                                <span>02</span>
+                                <i data-lucide="dice-5" aria-hidden="true"></i>
+                            </div>
+                            <h3>Atributos e rolagens 1d100</h3>
+                            <p>A aplicação orienta a distribuição dos valores 50, 40, 30, 20 e 10 entre Vida, Corpo, Mente, Presença e Espírito.</p>
+                            <div class="skill-visual" aria-hidden="true">
+                                <span><i data-lucide="heart-pulse"></i><b>Vida</b><small>50</small></span>
+                                <span><i data-lucide="brain"></i><b>Mente</b><small>40</small></span>
+                                <span><i data-lucide="sparkles"></i><b>Espírito</b><small>30</small></span>
+                            </div>
+                        </article>
+
+                        <article class="feature-block feature-block--gold" data-reveal>
+                            <div class="feature-block__top">
+                                <span>03</span>
+                                <i data-lucide="list-plus" aria-hidden="true"></i>
+                            </div>
+                            <h3>Perícias e habilidades próprias</h3>
+                            <p>O usuário pode criar especialidades com graus de S a E e cadastrar poderes, talentos e traços com custos e frequências próprias.</p>
+                            <div class="navigation-visual" aria-hidden="true">
+                                <span class="is-active"><i data-lucide="scroll-text"></i>Ficha</span>
+                                <span><i data-lucide="triangle-alert"></i>Defeitos</span>
+                                <span><i data-lucide="git-fork"></i>Árvore</span>
+                                <span><i data-lucide="trending-up"></i>Progressão</span>
+                            </div>
+                        </article>
+
+                        <article class="feature-block feature-block--green" data-reveal data-delay="80">
+                            <div class="feature-block__top">
+                                <span>04</span>
+                                <i data-lucide="archive" aria-hidden="true"></i>
+                            </div>
+                            <h3>Inventário e salvamento</h3>
+                            <p>Armas, armaduras, naves, droides e itens são gerenciados na ficha. O personagem também pode ser salvo, carregado, importado e exportado.</p>
+                            <div class="data-visual" aria-hidden="true">
+                                <span>SALVAR</span><i data-lucide="arrow-right"></i><span>JSON</span><i data-lucide="arrow-right"></i><span>CARREGAR</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="case-demo case-section" id="demonstracao" aria-labelledby="case-demo-title">
+                <div class="shell">
+                    <header class="case-heading case-heading--split" data-reveal>
+                        <div>
+                            <p class="eyebrow"><span>03</span> Demonstração</p>
+                            <h2 id="case-demo-title">Aplicação publicada para avaliação.</h2>
+                        </div>
+                        <p>A captura apresenta a interface real do projeto. A versão publicada permite testar a criação do personagem e os recursos da sessão.</p>
+                    </header>
+
+                    <div class="case-demo__viewer" data-reveal>
+                        <div class="case-demo__nav">
+                            <span class="case-demo__label">STAR WARS RPG / FICHA</span>
+                            <div class="case-demo__counter"><span class="status-dot"></span><b>PROJETO PUBLICADO</b></div>
+                        </div>
+                        <div class="case-demo__screen">
+                            <div>
+                                <a class="project-live-preview" href="https://ficha-rpg-stars-wars.vercel.app/" target="_blank" rel="noreferrer">
+                                    <img src="../assets/star-wars-rpg-interface.jpg" alt="Captura da ficha Star Wars RPG publicada" width="786" height="491">
+                                    <span>Abrir a ficha <i data-lucide="external-link" aria-hidden="true"></i></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="media-slots" data-reveal aria-label="Áreas da ficha Star Wars RPG">
+                        <div>
+                            <span>01 / FICHA</span>
+                            <strong>Personagem e sessão</strong>
+                            <i data-lucide="scroll-text" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <span>02 / DEFEITOS</span>
+                            <strong>Condições do personagem</strong>
+                            <i data-lucide="triangle-alert" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <span>03 / HABILIDADES</span>
+                            <strong>Árvore de evolução</strong>
+                            <i data-lucide="git-fork" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <span>04 / PROGRESSÃO</span>
+                            <strong>Evolução da campanha</strong>
+                            <i data-lucide="trending-up" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="development case-section" id="desenvolvimento" aria-labelledby="development-title">
+                <div class="shell development__layout">
+                    <header class="case-heading" data-reveal>
+                        <p class="eyebrow"><span>04</span> Processo de desenvolvimento</p>
+                        <h2 id="development-title">Evolução orientada pelas etapas de uso.</h2>
+                        <p>O desenvolvimento parte da criação do personagem e avança para as regras, os controles de sessão, a progressão e a persistência dos dados.</p>
+                    </header>
+
+                    <ol class="development-steps">
+                        <li data-reveal>
+                            <span class="development-steps__number">01</span>
+                            <div><small>ESCOPO</small><h3>Identidade do personagem</h3><p>Organização dos dados de nome, espécie, arquétipo, facção, planeta de origem, retrato e descrição.</p></div>
+                            <i data-lucide="user-round" aria-hidden="true"></i>
+                        </li>
+                        <li data-reveal>
+                            <span class="development-steps__number">02</span>
+                            <div><small>REGRAS</small><h3>Atributos e pontos</h3><p>Implementação da distribuição dos cinco valores e do cálculo de pontos para perícias e habilidades.</p></div>
+                            <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+                        </li>
+                        <li data-reveal>
+                            <span class="development-steps__number">03</span>
+                            <div><small>INTERFACE</small><h3>Painel de sessão</h3><p>Centralização de PV, esforço, conexão, movimento, condições e rolagens em uma área de acesso direto.</p></div>
+                            <i data-lucide="gauge" aria-hidden="true"></i>
+                        </li>
+                        <li data-reveal>
+                            <span class="development-steps__number">04</span>
+                            <div><small>CONTEÚDO</small><h3>Recursos personalizados</h3><p>Criação e edição de perícias, habilidades, equipamentos, registros narrativos e notas do mestre.</p></div>
+                            <i data-lucide="list-plus" aria-hidden="true"></i>
+                        </li>
+                        <li data-reveal>
+                            <span class="development-steps__number">05</span>
+                            <div><small>PERSISTÊNCIA</small><h3>Gerenciamento dos dados</h3><p>Implementação de salvamento automático, carregamento e arquivos JSON para portabilidade da ficha.</p></div>
+                            <i data-lucide="save" aria-hidden="true"></i>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="shell architecture" data-reveal>
+                    <div class="architecture__copy">
+                        <p class="eyebrow"><span>CORE</span> Regra central</p>
+                        <h3>Os atributos estruturam os demais recursos da ficha.</h3>
+                        <p>Cada valor gera pontos para especialidades e participa das rolagens, conectando a criação do personagem ao uso durante a sessão.</p>
+                    </div>
+                    <div class="architecture__code" aria-label="Resumo das regras da ficha Star Wars RPG">
+                        <div><span>REGRAS_DA_FICHA</span><span>● ATIVAS</span></div>
+                        <pre><code><b>atributos</b> = [<span>50, 40, 30, 20, 10</span>]
+
+pontos = (atributo / <span>10</span>) × <span>2</span>
+rolagem = <strong>1d100</strong>
+graus = [S, A, B, C, D, E]</code></pre>
+                        <footer><span>5 atributos</span><span>Rolagens 1d100</span></footer>
+                    </div>
+                </div>
+            </section>
+
+            <section class="project-stack case-section" aria-labelledby="project-stack-title">
+                <div class="shell project-stack__layout">
+                    <div data-reveal>
+                        <p class="eyebrow"><span>05</span> Construção</p>
+                        <h2 id="project-stack-title">Arquitetura modular preparada para expansão.</h2>
+                        <p>A estrutura separa estilos e comportamentos por responsabilidade, facilitando a manutenção e a inclusão de novos recursos.</p>
+                    </div>
+                    <dl class="project-stack__list" data-reveal data-delay="100">
+                        <div><dt>HTML5</dt><dd>Estrutura das abas e formulários</dd><span>01</span></div>
+                        <div><dt>CSS3</dt><dd>Componentes e layout responsivo</dd><span>02</span></div>
+                        <div><dt>JavaScript</dt><dd>Rolagens, listas e regras</dd><span>03</span></div>
+                        <div><dt>Web Storage</dt><dd>Salvamento local e arquivos JSON</dd><span>04</span></div>
+                    </dl>
+                </div>
+            </section>
+
+            <footer class="next-project">
+                <div class="next-project__grid" aria-hidden="true"></div>
+                <div class="shell next-project__inner" data-reveal>
+                    <p class="eyebrow"><span>BACK / 01</span> Outro projeto</p>
+                    <h2>Conheça também a ficha automatizada desenvolvida para Persona RPG.</h2>
+                    <a class="button button--primary" href="./persona-rpg.html">
+                        Ver Persona RPG
+                        <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </footer>
+        </article>
+    </main>
+
+    <site-footer data-root=".."></site-footer>
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="../components/site-shell.js" defer></script>
+    <script src="../scripts/main.js" defer></script>
+</body>
+</html>
